@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fff8f5;
+  color: #4a1942;
+}
+
+::selection {
+  background-color: #ff6fa5;
+  color: #fff8f5;
+}
+
+/* Soft scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #ffe1ec;
+}
+::-webkit-scrollbar-thumb {
+  background: #ff6fa5;
+  border-radius: 999px;
+}
+
+/* Reduced motion: kill ambient/decorative animation, keep instant states */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.text-balance {
+  text-wrap: balance;
+}
