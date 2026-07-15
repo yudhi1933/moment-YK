@@ -31,7 +31,7 @@ export const moments: Moment[] = [
     subtitle: "Untuk Kerianti, dari yang selalu sayang",
     date: "2026-11-17",
     href: "/ulang-tahun-ke-17",
-    status: "active",
+    status: "locked",
     emoji: "🎂",
   },
   {
